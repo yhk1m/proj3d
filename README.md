@@ -77,5 +77,5 @@ CHANGELOG.md               바뀐 내용 기록
 
 ## 만든 사람
 
-양정고등학교 지리교사 김용현  
-문의: bgnlkim@gmail.com
+© 2026 Yonghyun Kim  
+문의: yhk1m@muse.ai
